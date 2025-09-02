@@ -32,7 +32,7 @@ O projeto implementa um sistema em **Java** para **cadastro e consulta de pets**
 ---
 
 ## 🚀 Tecnologias Utilizadas
-- ☕ **Java 17+**
+- ☕ **Java 23+**
 - 📑 **Arquivos CSV e TXT para persistência**
 
 ---
